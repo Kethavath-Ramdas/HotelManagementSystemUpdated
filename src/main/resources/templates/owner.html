@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Owner Page</title>
+</head>
+<body>
+
+<h2>Owners List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+    </tr>
+
+    <tr th:each="o : ${owners}">
+        <td th:text="${o.ownerId}"></td>
+        <td th:text="${o.ownerName}"></td>
+        <td th:text="${o.email}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
